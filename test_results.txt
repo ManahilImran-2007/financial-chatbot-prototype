@@ -1,0 +1,36 @@
+GFC Financial Chatbot — Test Run
+==================================================
+
+User: What is the total revenue for Microsoft in 2025?
+Bot:  Microsoft's total revenue in 2025 was $281,724 million.
+
+User: What is Tesla's net income in 2023?
+Bot:  Tesla's net income in 2023 was $14,974 million.
+
+User: How has net income changed for Tesla?
+Bot:  Tesla's net income decreased by 46.1% from 2024 to 2025.
+
+User: What are Apple's total assets in 2024?
+Bot:  Apple's total assets in 2024 was $364,980 million.
+
+User: What is the total liabilities for Microsoft in 2023?
+Bot:  Microsoft's total liabilities in 2023 was $205,753 million.
+
+User: What is the operating cash flow for Apple in 2025?
+Bot:  Apple's operating cash flow in 2025 was $111,482 million.
+
+User: Compare Microsoft and Apple in 2025
+Bot:  In 2025, Microsoft's revenue was $281,724M compared to Apple's $416,161M.
+
+User: How has revenue grown for Apple?
+Bot:  Apple's total revenue increased by 6.4% from 2024 to 2025.
+
+User: What about net income?
+Bot:  Apple's net income in 2025 was $112,010 million.
+
+User: What is the weather today?
+Bot:  Sorry, I can only answer questions about revenue, net income, total assets, total liabilities, and operating cash flow for Microsoft, Tesla, and Apple (2023-2025). Try asking, for example: 'What was Tesla's net income in 2024?'
+
+User: [empty input]
+Bot:  I didn't catch that — could you ask me a question about revenue, net income, assets, liabilities, or cash flow?
+
