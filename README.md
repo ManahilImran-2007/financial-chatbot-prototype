@@ -1,6 +1,6 @@
 # Financial Chatbot Prototype
 
-A rule-based chatbot prototype that answers questions about the financial performance of Microsoft, Tesla, and Apple (fiscal years 2023–2025), built as part of BCG's GenAI Consulting job simulation on Forage.
+A rule-based chatbot prototype that answers questions about the financial performance of Microsoft, Tesla, and Apple (fiscal years 2023–2025).
 
 ## What it does
 
